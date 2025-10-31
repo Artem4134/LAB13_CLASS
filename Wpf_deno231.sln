@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wpf_deno231", "Wpf_deno231\Wpf_deno231.csproj", "{202C8660-0411-4BC9-BFE9-8E001A7E9352}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodoApp", "TodoApp\TodoApp.csproj", "{C590FBB6-590F-4A9B-93AF-AF73FEA3CB04}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{202C8660-0411-4BC9-BFE9-8E001A7E9352}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{202C8660-0411-4BC9-BFE9-8E001A7E9352}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{202C8660-0411-4BC9-BFE9-8E001A7E9352}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{202C8660-0411-4BC9-BFE9-8E001A7E9352}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C590FBB6-590F-4A9B-93AF-AF73FEA3CB04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C590FBB6-590F-4A9B-93AF-AF73FEA3CB04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C590FBB6-590F-4A9B-93AF-AF73FEA3CB04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C590FBB6-590F-4A9B-93AF-AF73FEA3CB04}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B088B993-F9E7-46A8-8262-17BDAB58CB80}
+	EndGlobalSection
+EndGlobal
